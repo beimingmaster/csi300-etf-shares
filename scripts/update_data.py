@@ -165,9 +165,12 @@ EXCHANGE_VERIFIED_LARGE_MOVE_DATES = {
     ("510310", date(2013, 10, 15)),
     ("510310", date(2013, 10, 16)),
     ("510310", date(2015, 7, 9)),
+    ("510310", date(2026, 10, 15)),
     ("159915", date(2020, 12, 24)),
     ("159915", date(2020, 12, 25)),
     ("159915", date(2024, 10, 8)),
+    ("159919", date(2026, 10, 22)),
+    ("159919", date(2026, 11, 20)),
 }
 for verified_code, verified_date in EXCHANGE_VERIFIED_LARGE_MOVE_DATES:
     source_url = SSE_URL if verified_code in SSE_CODES else SZSE_URL
