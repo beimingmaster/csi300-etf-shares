@@ -138,19 +138,20 @@ class HolderDataContractTest(unittest.TestCase):
         periods = self.data["periods"]
         metadata = self.data["metadata"]
 
-        self.assertEqual(len(periods), 28)
+        self.assertEqual(len(periods), 29)
         self.assertEqual(periods, sorted(set(periods)))
         self.assertEqual(periods[0], "2012-06-30")
-        self.assertEqual(periods[-1], "2025-12-31")
-        self.assertEqual(metadata["latest_disclosure_date"], "2026-03-31")
+        self.assertEqual(periods[-1], "2026-06-30")
+        self.assertEqual(metadata["latest_period"], periods[-1])
+        self.assertEqual(metadata["latest_disclosure_date"], "2026-08-31")
         self.assertEqual(metadata["disclosure_frequency"], "semiannual")
         self.assertFalse(metadata["q1_2026_holder_data_available"])
-        self.assertEqual(metadata["report_count"], 134)
+        self.assertEqual(metadata["report_count"], 139)
         self.assertEqual(
             metadata["reports_per_fund"],
-            {"510300": 27, "510310": 26, "510330": 26, "159919": 27, "159915": 28},
+            {"510300": 28, "510310": 27, "510330": 27, "159919": 28, "159915": 29},
         )
-        self.assertEqual(sum(metadata["source_kind_counts"].values()), 134)
+        self.assertEqual(sum(metadata["source_kind_counts"].values()), 139)
         self.assertEqual({fund["code"] for fund in self.data["funds"]}, HOLDER_ALL_CODES)
         self.assertEqual(set(metadata["aggregate_fund_codes"]), DAILY_AGGREGATE_CODES)
         self.assertEqual(set(metadata["standalone_fund_codes"]), HOLDER_STANDALONE_CODES)
@@ -265,17 +266,52 @@ class HolderDataContractTest(unittest.TestCase):
 
     def test_chinext_fund_is_precise_and_standalone(self):
         series = self.data["series"]["159915"]
+        year_end = self.data["periods"].index("2025-12-31")
 
-        self.assertEqual(series["total_shares_100m"][-1], 315.071236)
+        self.assertEqual(series["total_shares_100m"][year_end], 315.071236)
         self.assertEqual(
-            series["categories"]["national_team"]["shares_100m"][-1],
+            series["categories"]["national_team"]["shares_100m"][year_end],
             170.197842,
         )
         self.assertAlmostEqual(
-            series["categories"]["individual"]["ratio_pct"][-1],
+            series["categories"]["individual"]["ratio_pct"][year_end],
             21.16726,
             places=5,
         )
+
+    def test_2026_interim_shares_and_undisclosed_holder_lists(self):
+        # Total, institutional excluding feeder funds, and individual shares.
+        expected = {
+            "510300": (18_914_887_690, 11_660_211_416, 6_232_594_106),
+            "510310": (11_644_903_922, 6_076_215_048, 1_348_695_387),
+            "510330": (7_489_149_828, 4_529_870_793, 316_996_065),
+            "159919": (6_939_216_676, 4_743_561_978, 785_225_778),
+            "159915": (10_750_023_559, 4_498_222_125, 3_958_860_972),
+        }
+        period = "2026-06-30"
+        index = self.data["periods"].index(period)
+        with HOLDER_CSV_PATH.open(encoding="utf-8", newline="") as handle:
+            rows = [row for row in csv.DictReader(handle) if row["period_end"] == period]
+        self.assertEqual(len(rows), 15)
+        by_key = {(row["fund_code"], row["category"]): row for row in rows}
+        for code, (total, institutions, individuals) in expected.items():
+            shares = by_key[code, "national_team"]
+            self.assertEqual(int(shares["total_shares"]), total)
+            self.assertEqual(shares["precision_status"], "not_disclosed")
+            for field in ("holder_shares", "holder_shares_100m", "holder_ratio_pct"):
+                self.assertEqual(shares[field], "")
+            self.assertEqual(int(by_key[code, "other_institution"]["holder_shares"]), institutions)
+            self.assertEqual(int(by_key[code, "individual"]["holder_shares"]), individuals)
+        for series in [*self.data["series"].values(), self.data["aggregate"]]:
+            national = series["categories"]["national_team"]
+            self.assertIsNone(national["shares_100m"][index])
+            self.assertIsNone(national["ratio_pct"][index])
+            self.assertEqual(national["precision"][index], "not_disclosed")
+            self.assertEqual(
+                series["categories"]["other_institution"]["precision"][index],
+                "includes_unidentified_national_team",
+            )
+        self.assertEqual(self.data["aggregate"]["total_shares_100m"][index], 449.881581)
 
 
 if __name__ == "__main__":

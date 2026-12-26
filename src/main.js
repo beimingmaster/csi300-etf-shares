@@ -921,6 +921,9 @@ async function renderHolderFund(data, fund) {
 
 
 function populateHolderSummary(data) {
+  const { start_period, report_count, period_count } = data.metadata;
+  document.querySelector("#holder-coverage").textContent =
+    `自${formatDate(start_period)}起，共收录${report_count}份中报和年报，覆盖${period_count}个半年度。`;
   document.querySelector("#holder-latest-period").textContent = formatDate(
     data.metadata.latest_period,
   );

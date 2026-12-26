@@ -2,19 +2,19 @@
   "schema_version": "2.0",
   "metadata": {
     "start_period": "2012-06-30",
-    "latest_period": "2025-12-31",
-    "latest_disclosure_date": "2026-03-31",
-    "period_count": 28,
-    "report_count": 134,
+    "latest_period": "2026-06-30",
+    "latest_disclosure_date": "2026-08-31",
+    "period_count": 29,
+    "report_count": 139,
     "reports_per_fund": {
-      "510300": 27,
-      "510310": 26,
-      "510330": 26,
-      "159919": 27,
-      "159915": 28
+      "510300": 28,
+      "510310": 27,
+      "510330": 27,
+      "159919": 28,
+      "159915": 29
     },
     "source_kind_counts": {
-      "csrc_official_pdf": 16,
+      "csrc_official_pdf": 21,
       "manager_official_pdf": 86,
       "public_report_mirror": 32
     },
@@ -32,7 +32,7 @@
     ],
     "q1_2026_holder_data_available": false,
     "national_team_definition": "定期报告前十名持有人中明确命名的中央汇金和中国证券金融账户合计",
-    "national_team_missing_note": "未进入前十大或未识别到国家队时留空，不记为零",
+    "national_team_missing_note": "报告未披露前十名持有人，或名单中未识别到国家队时，份额留空",
     "other_institution_definition": "可比机构份额扣除已识别国家队份额，包含保险、券商、银行、资管等，不含ETF联接基金；国家队未识别期为上限",
     "aggregate_definition": "四只沪深300ETF在各报告期可用成员的原始份额直接相加，占比为合计分类份额除以合计总份额；159915仅单独展示，不进入汇总",
     "connection_line_note": "连接线仅辅助观察中报和年报披露点次序，不代表半年内连续持仓路径"
@@ -91,7 +91,8 @@
     "2024-06-30",
     "2024-12-31",
     "2025-06-30",
-    "2025-12-31"
+    "2025-12-31",
+    "2026-06-30"
   ],
   "funds": [
     {
@@ -117,7 +118,7 @@
   ],
   "series": {
     "510300": {
-      "report_count": 27,
+      "report_count": 28,
       "first_report_period": "2012-12-31",
       "total_shares_100m": [
         null,
@@ -147,7 +148,8 @@
         607.396877,
         893.866877,
         940.423877,
-        888.295877
+        888.295877,
+        189.148877
       ],
       "categories": {
         "national_team": {
@@ -179,7 +181,8 @@
             363.826404,
             622.759272,
             735.130738,
-            735.130738
+            735.130738,
+            null
           ],
           "ratio_pct": [
             null,
@@ -209,7 +212,8 @@
             59.899288,
             69.670248,
             78.170148,
-            82.757419
+            82.757419,
+            null
           ],
           "precision": [
             null,
@@ -239,7 +243,8 @@
             "lower_bound",
             "lower_bound",
             "lower_bound",
-            "lower_bound"
+            "lower_bound",
+            "not_disclosed"
           ],
           "precision_labels": [
             null,
@@ -269,7 +274,8 @@
             "前十大持有人中已识别国家队下限",
             "前十大持有人中已识别国家队下限",
             "前十大持有人中已识别国家队下限",
-            "前十大持有人中已识别国家队下限"
+            "前十大持有人中已识别国家队下限",
+            "报告未披露前十名持有人，无法识别国家队份额"
           ]
         },
         "other_institution": {
@@ -301,7 +307,8 @@
             118.445657,
             119.678053,
             84.013244,
-            66.765928
+            66.765928,
+            116.602114
           ],
           "ratio_pct": [
             null,
@@ -331,7 +338,8 @@
             19.500538,
             13.3888,
             8.933551,
-            7.516181
+            7.516181,
+            61.645681
           ],
           "precision": [
             null,
@@ -361,7 +369,8 @@
             "upper_bound",
             "upper_bound",
             "upper_bound",
-            "upper_bound"
+            "upper_bound",
+            "includes_unidentified_national_team"
           ],
           "precision_labels": [
             null,
@@ -391,7 +400,8 @@
             "扣除已识别国家队后的其他机构上限",
             "扣除已识别国家队后的其他机构上限",
             "扣除已识别国家队后的其他机构上限",
-            "扣除已识别国家队后的其他机构上限"
+            "扣除已识别国家队后的其他机构上限",
+            "已扣除联接基金，无法单独扣除国家队份额，仅为上限"
           ]
         },
         "individual": {
@@ -423,7 +433,8 @@
             118.691376,
             145.877324,
             114.759936,
-            79.748686
+            79.748686,
+            62.325941
           ],
           "ratio_pct": [
             null,
@@ -453,10 +464,12 @@
             19.540992,
             16.319804,
             12.203001,
-            8.977717
+            8.977717,
+            32.950733
           ],
           "precision": [
             null,
+            "exact",
             "exact",
             "exact",
             "exact",
@@ -487,6 +500,7 @@
           ],
           "precision_labels": [
             null,
+            "报告原表精确值",
             "报告原表精确值",
             "报告原表精确值",
             "报告原表精确值",
@@ -519,7 +533,7 @@
       }
     },
     "510310": {
-      "report_count": 26,
+      "report_count": 27,
       "first_report_period": "2013-06-30",
       "total_shares_100m": [
         null,
@@ -549,7 +563,8 @@
         824.252152,
         640.933885,
         684.247675,
-        659.344317
+        659.344317,
+        116.449039
       ],
       "categories": {
         "national_team": {
@@ -581,7 +596,8 @@
             558.017158,
             472.682496,
             561.480855,
-            561.480855
+            561.480855,
+            null
           ],
           "ratio_pct": [
             null,
@@ -611,7 +627,8 @@
             67.699812,
             73.749026,
             82.058131,
-            85.157457
+            85.157457,
+            null
           ],
           "precision": [
             null,
@@ -641,7 +658,8 @@
             "lower_bound",
             "lower_bound",
             "lower_bound",
-            "lower_bound"
+            "lower_bound",
+            "not_disclosed"
           ],
           "precision_labels": [
             null,
@@ -671,7 +689,8 @@
             "前十大持有人中已识别国家队下限",
             "前十大持有人中已识别国家队下限",
             "前十大持有人中已识别国家队下限",
-            "前十大持有人中已识别国家队下限"
+            "前十大持有人中已识别国家队下限",
+            "报告未披露前十名持有人，无法识别国家队份额"
           ]
         },
         "other_institution": {
@@ -703,7 +722,8 @@
             147.470872,
             91.558387,
             54.879106,
-            42.503299
+            42.503299,
+            60.76215
           ],
           "ratio_pct": [
             null,
@@ -733,7 +753,8 @@
             17.891475,
             14.285153,
             8.020357,
-            6.446298
+            6.446298,
+            52.179177
           ],
           "precision": [
             null,
@@ -763,7 +784,8 @@
             "upper_bound",
             "upper_bound",
             "upper_bound",
-            "upper_bound"
+            "upper_bound",
+            "includes_unidentified_national_team"
           ],
           "precision_labels": [
             null,
@@ -793,7 +815,8 @@
             "扣除已识别国家队后的其他机构上限",
             "扣除已识别国家队后的其他机构上限",
             "扣除已识别国家队后的其他机构上限",
-            "扣除已识别国家队后的其他机构上限"
+            "扣除已识别国家队后的其他机构上限",
+            "已扣除联接基金，无法单独扣除国家队份额，仅为上限"
           ]
         },
         "individual": {
@@ -825,7 +848,8 @@
             40.541056,
             27.305372,
             21.961637,
-            16.141294
+            16.141294,
+            13.486954
           ],
           "ratio_pct": [
             null,
@@ -855,11 +879,13 @@
             4.918526,
             4.260248,
             3.209603,
-            2.448083
+            2.448083,
+            11.581851
           ],
           "precision": [
             null,
             null,
+            "exact",
             "exact",
             "exact",
             "exact",
@@ -890,6 +916,7 @@
           "precision_labels": [
             null,
             null,
+            "报告原表精确值",
             "报告原表精确值",
             "报告原表精确值",
             "报告原表精确值",
@@ -921,7 +948,7 @@
       }
     },
     "510330": {
-      "report_count": 26,
+      "report_count": 27,
       "first_report_period": "2013-06-30",
       "total_shares_100m": [
         null,
@@ -951,7 +978,8 @@
         278.282498,
         398.279498,
         479.657498,
-        474.248498
+        474.248498,
+        74.891498
       ],
       "categories": {
         "national_team": {
@@ -983,7 +1011,8 @@
             211.093274,
             325.830938,
             420.280223,
-            420.280223
+            420.280223,
+            null
           ],
           "ratio_pct": [
             null,
@@ -1013,7 +1042,8 @@
             75.855749,
             81.809618,
             87.620901,
-            88.620254
+            88.620254,
+            null
           ],
           "precision": [
             null,
@@ -1043,7 +1073,8 @@
             "lower_bound",
             "lower_bound",
             "lower_bound",
-            "lower_bound"
+            "lower_bound",
+            "not_disclosed"
           ],
           "precision_labels": [
             null,
@@ -1073,7 +1104,8 @@
             "前十大持有人中已识别国家队下限",
             "前十大持有人中已识别国家队下限",
             "前十大持有人中已识别国家队下限",
-            "前十大持有人中已识别国家队下限"
+            "前十大持有人中已识别国家队下限",
+            "报告未披露前十名持有人，无法识别国家队份额"
           ]
         },
         "other_institution": {
@@ -1105,7 +1137,8 @@
             32.064043,
             36.713334,
             26.222948,
-            24.11433
+            24.11433,
+            45.298708
           ],
           "ratio_pct": [
             null,
@@ -1135,7 +1168,8 @@
             11.52212,
             9.217982,
             5.467015,
-            5.084746
+            5.084746,
+            60.485781
           ],
           "precision": [
             null,
@@ -1165,7 +1199,8 @@
             "upper_bound",
             "upper_bound",
             "upper_bound",
-            "upper_bound"
+            "upper_bound",
+            "includes_unidentified_national_team"
           ],
           "precision_labels": [
             null,
@@ -1195,7 +1230,8 @@
             "扣除已识别国家队后的其他机构上限",
             "扣除已识别国家队后的其他机构上限",
             "扣除已识别国家队后的其他机构上限",
-            "扣除已识别国家队后的其他机构上限"
+            "扣除已识别国家队后的其他机构上限",
+            "已扣除联接基金，无法单独扣除国家队份额，仅为上限"
           ]
         },
         "individual": {
@@ -1227,7 +1263,8 @@
             7.19851,
             7.318357,
             5.168536,
-            3.688032
+            3.688032,
+            3.169961
           ],
           "ratio_pct": [
             null,
@@ -1257,11 +1294,13 @@
             2.586764,
             1.837493,
             1.077547,
-            0.777658
+            0.777658,
+            4.232738
           ],
           "precision": [
             null,
             null,
+            "exact",
             "exact",
             "exact",
             "exact",
@@ -1292,6 +1331,7 @@
           "precision_labels": [
             null,
             null,
+            "报告原表精确值",
             "报告原表精确值",
             "报告原表精确值",
             "报告原表精确值",
@@ -1323,7 +1363,7 @@
       }
     },
     "159919": {
-      "report_count": 27,
+      "report_count": 28,
       "first_report_period": "2012-12-31",
       "total_shares_100m": [
         null,
@@ -1353,7 +1393,8 @@
         286.670167,
         379.037167,
         412.409167,
-        408.188167
+        408.188167,
+        69.392167
       ],
       "categories": {
         "national_team": {
@@ -1385,7 +1426,8 @@
             203.572707,
             298.414896,
             354.98495,
-            354.98495
+            354.98495,
+            null
           ],
           "ratio_pct": [
             null,
@@ -1415,7 +1457,8 @@
             71.012868,
             78.729719,
             86.075912,
-            86.966007
+            86.966007,
+            null
           ],
           "precision": [
             null,
@@ -1445,7 +1488,8 @@
             "lower_bound",
             "lower_bound",
             "lower_bound",
-            "lower_bound"
+            "lower_bound",
+            "not_disclosed"
           ],
           "precision_labels": [
             null,
@@ -1475,7 +1519,8 @@
             "前十大持有人中已识别国家队下限",
             "前十大持有人中已识别国家队下限",
             "前十大持有人中已识别国家队下限",
-            "前十大持有人中已识别国家队下限"
+            "前十大持有人中已识别国家队下限",
+            "报告未披露前十名持有人，无法识别国家队份额"
           ]
         },
         "other_institution": {
@@ -1507,7 +1552,8 @@
             43.169741,
             42.274819,
             25.520325,
-            27.42051
+            27.42051,
+            47.43562
           ],
           "ratio_pct": [
             null,
@@ -1537,7 +1583,8 @@
             15.059028,
             11.153212,
             6.188108,
-            6.717615
+            6.717615,
+            68.358753
           ],
           "precision": [
             null,
@@ -1567,7 +1614,8 @@
             "upper_bound",
             "upper_bound",
             "upper_bound",
-            "upper_bound"
+            "upper_bound",
+            "includes_unidentified_national_team"
           ],
           "precision_labels": [
             null,
@@ -1597,7 +1645,8 @@
             "扣除已识别国家队后的其他机构上限",
             "扣除已识别国家队后的其他机构上限",
             "扣除已识别国家队后的其他机构上限",
-            "扣除已识别国家队后的其他机构上限"
+            "扣除已识别国家队后的其他机构上限",
+            "已扣除联接基金，无法单独扣除国家队份额，仅为上限"
           ]
         },
         "individual": {
@@ -1629,7 +1678,8 @@
             15.864904,
             20.386079,
             14.325518,
-            10.447418
+            10.447418,
+            7.852258
           ],
           "ratio_pct": [
             null,
@@ -1659,10 +1709,12 @@
             5.534201,
             5.378385,
             3.473618,
-            2.559461
+            2.559461,
+            11.31577
           ],
           "precision": [
             null,
+            "exact",
             "exact",
             "exact",
             "exact",
@@ -1693,6 +1745,7 @@
           ],
           "precision_labels": [
             null,
+            "报告原表精确值",
             "报告原表精确值",
             "报告原表精确值",
             "报告原表精确值",
@@ -1725,7 +1778,7 @@
       }
     },
     "159915": {
-      "report_count": 28,
+      "report_count": 29,
       "first_report_period": "2012-06-30",
       "total_shares_100m": [
         6.114549,
@@ -1755,7 +1808,8 @@
         312.481236,
         435.721236,
         401.261236,
-        315.071236
+        315.071236,
+        107.500236
       ],
       "categories": {
         "national_team": {
@@ -1787,7 +1841,8 @@
             119.632389,
             149.317972,
             170.197842,
-            170.197842
+            170.197842,
+            null
           ],
           "ratio_pct": [
             null,
@@ -1817,7 +1872,8 @@
             38.284663,
             34.269152,
             42.41572,
-            54.018845
+            54.018845,
+            null
           ],
           "precision": [
             "not_identified",
@@ -1847,7 +1903,8 @@
             "lower_bound",
             "lower_bound",
             "lower_bound",
-            "lower_bound"
+            "lower_bound",
+            "not_disclosed"
           ],
           "precision_labels": [
             "前十大持有人未识别到国家队，不代表持仓为零",
@@ -1877,7 +1934,8 @@
             "前十大持有人中已识别国家队下限",
             "前十大持有人中已识别国家队下限",
             "前十大持有人中已识别国家队下限",
-            "前十大持有人中已识别国家队下限"
+            "前十大持有人中已识别国家队下限",
+            "报告未披露前十名持有人，无法识别国家队份额"
           ]
         },
         "other_institution": {
@@ -1909,7 +1967,8 @@
             42.180633,
             52.725813,
             49.073872,
-            47.288051
+            47.288051,
+            44.982221
           ],
           "ratio_pct": [
             10.583625,
@@ -1939,7 +1998,8 @@
             13.498613,
             12.100813,
             12.229906,
-            15.008686
+            15.008686,
+            41.843835
           ],
           "precision": [
             "includes_unidentified_national_team",
@@ -1969,7 +2029,8 @@
             "upper_bound",
             "upper_bound",
             "upper_bound",
-            "upper_bound"
+            "upper_bound",
+            "includes_unidentified_national_team"
           ],
           "precision_labels": [
             "包含未进入前十或未识别的国家队持仓，为其他机构上限",
@@ -1999,7 +2060,8 @@
             "扣除已识别国家队后的其他机构上限",
             "扣除已识别国家队后的其他机构上限",
             "扣除已识别国家队后的其他机构上限",
-            "扣除已识别国家队后的其他机构上限"
+            "扣除已识别国家队后的其他机构上限",
+            "已扣除联接基金，无法单独扣除国家队份额，仅为上限"
           ]
         },
         "individual": {
@@ -2031,7 +2093,8 @@
             108.801526,
             186.120495,
             136.622998,
-            66.691941
+            66.691941,
+            39.58861
           ],
           "ratio_pct": [
             48.164942,
@@ -2061,9 +2124,11 @@
             34.818579,
             42.715498,
             34.048392,
-            21.167258
+            21.167258,
+            36.826533
           ],
           "precision": [
+            "exact",
             "exact",
             "exact",
             "exact",
@@ -2094,6 +2159,7 @@
             "exact"
           ],
           "precision_labels": [
+            "报告原表精确值",
             "报告原表精确值",
             "报告原表精确值",
             "报告原表精确值",
@@ -2156,6 +2222,7 @@
       4,
       4,
       4,
+      4,
       4
     ],
     "total_shares_100m": [
@@ -2186,7 +2253,8 @@
       1996.601694,
       2312.117427,
       2516.738217,
-      2430.076859
+      2430.076859,
+      449.881581
     ],
     "categories": {
       "national_team": {
@@ -2218,7 +2286,8 @@
           1336.509542,
           1719.687602,
           2071.876766,
-          2071.876766
+          2071.876766,
+          null
         ],
         "ratio_pct": [
           null,
@@ -2248,7 +2317,8 @@
           66.939217,
           74.377174,
           82.323889,
-          85.259722
+          85.259722,
+          null
         ],
         "precision": [
           null,
@@ -2278,7 +2348,8 @@
           "lower_bound",
           "lower_bound",
           "lower_bound",
-          "lower_bound"
+          "lower_bound",
+          "not_disclosed"
         ],
         "precision_labels": [
           null,
@@ -2308,7 +2379,8 @@
           "前十大持有人中已识别国家队下限",
           "前十大持有人中已识别国家队下限",
           "前十大持有人中已识别国家队下限",
-          "前十大持有人中已识别国家队下限"
+          "前十大持有人中已识别国家队下限",
+          "前十名持有人名单披露不全，国家队汇总留空"
         ]
       },
       "other_institution": {
@@ -2340,7 +2412,8 @@
           341.150313,
           290.224593,
           190.635624,
-          160.804066
+          160.804066,
+          270.098592
         ],
         "ratio_pct": [
           null,
@@ -2370,7 +2443,8 @@
           17.086548,
           12.552329,
           7.57471,
-          6.617242
+          6.617242,
+          60.037709
         ],
         "precision": [
           null,
@@ -2400,7 +2474,8 @@
           "upper_bound",
           "upper_bound",
           "upper_bound",
-          "upper_bound"
+          "upper_bound",
+          "includes_unidentified_national_team"
         ],
         "precision_labels": [
           null,
@@ -2430,7 +2505,8 @@
           "扣除已识别国家队后的其他机构上限",
           "扣除已识别国家队后的其他机构上限",
           "扣除已识别国家队后的其他机构上限",
-          "扣除已识别国家队后的其他机构上限"
+          "扣除已识别国家队后的其他机构上限",
+          "前十名持有人名单披露不全，仅为其他机构汇总上限"
         ]
       },
       "individual": {
@@ -2462,7 +2538,8 @@
           182.295846,
           200.887132,
           156.215628,
-          110.02543
+          110.02543,
+          86.835113
         ],
         "ratio_pct": [
           null,
@@ -2492,10 +2569,12 @@
           9.130306,
           8.688449,
           6.207067,
-          4.527652
+          4.527652,
+          19.301771
         ],
         "precision": [
           null,
+          "exact",
           "exact",
           "exact",
           "exact",
@@ -2526,6 +2605,7 @@
         ],
         "precision_labels": [
           null,
+          "报告原表精确值",
           "报告原表精确值",
           "报告原表精确值",
           "报告原表精确值",
@@ -4567,6 +4647,81 @@
       "source_page_numbers": "63;65",
       "national_team_status": "lower_bound",
       "national_team_account_count": 2
+    },
+    {
+      "fund_code": "510300",
+      "period_end": "2026-06-30",
+      "report_type": "interim",
+      "report_send_date": "2026-08-29",
+      "official_upload_date": "2026-08-28",
+      "instance_id": "1570923",
+      "official_pdf_url": "http://eid.csrc.gov.cn/fund/disclose/instance_show_pdf_id.do?instanceid=1570923",
+      "source_kind": "csrc_official_pdf",
+      "crosscheck_url": "https://fund.eastmoney.com/gonggao/510300,AN202608291828684524.html",
+      "holder_table_page": 60,
+      "source_page_numbers": "60",
+      "national_team_status": "not_disclosed",
+      "national_team_account_count": null
+    },
+    {
+      "fund_code": "510310",
+      "period_end": "2026-06-30",
+      "report_type": "interim",
+      "report_send_date": "2026-08-31",
+      "official_upload_date": "2026-08-28",
+      "instance_id": "1569930",
+      "official_pdf_url": "http://eid.csrc.gov.cn/fund/disclose/instance_show_pdf_id.do?instanceid=1569930",
+      "source_kind": "csrc_official_pdf",
+      "crosscheck_url": "https://fund.eastmoney.com/gonggao/510310,AN202608301828743058.html",
+      "holder_table_page": 57,
+      "source_page_numbers": "57;58",
+      "national_team_status": "not_disclosed",
+      "national_team_account_count": null
+    },
+    {
+      "fund_code": "510330",
+      "period_end": "2026-06-30",
+      "report_type": "interim",
+      "report_send_date": "2026-08-31",
+      "official_upload_date": "2026-08-28",
+      "instance_id": "1565565",
+      "official_pdf_url": "http://eid.csrc.gov.cn/fund/disclose/instance_show_pdf_id.do?instanceid=1565565",
+      "source_kind": "csrc_official_pdf",
+      "crosscheck_url": "https://fund.eastmoney.com/gonggao/510330,AN202608301828742580.html",
+      "holder_table_page": 60,
+      "source_page_numbers": "60;61",
+      "national_team_status": "not_disclosed",
+      "national_team_account_count": null
+    },
+    {
+      "fund_code": "159919",
+      "period_end": "2026-06-30",
+      "report_type": "interim",
+      "report_send_date": "2026-08-31",
+      "official_upload_date": "2026-08-28",
+      "instance_id": "1572497",
+      "official_pdf_url": "http://eid.csrc.gov.cn/fund/disclose/instance_show_pdf_id.do?instanceid=1572497",
+      "source_kind": "csrc_official_pdf",
+      "crosscheck_url": "https://fund.eastmoney.com/gonggao/159919,AN202608301828737312.html",
+      "holder_table_page": 52,
+      "source_page_numbers": "52",
+      "national_team_status": "not_disclosed",
+      "national_team_account_count": null
+    },
+    {
+      "fund_code": "159915",
+      "period_end": "2026-06-30",
+      "report_type": "interim",
+      "report_send_date": "2026-08-31",
+      "official_upload_date": "2026-08-28",
+      "instance_id": "1569954",
+      "official_pdf_url": "http://eid.csrc.gov.cn/fund/disclose/instance_show_pdf_id.do?instanceid=1569954",
+      "source_kind": "csrc_official_pdf",
+      "crosscheck_url": "https://fund.eastmoney.com/gonggao/159915,AN202608301828738228.html",
+      "holder_table_page": 47,
+      "source_page_numbers": "47;48",
+      "national_team_status": "not_disclosed",
+      "national_team_account_count": null
     }
   ]
 }
