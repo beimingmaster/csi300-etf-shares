@@ -17463,3 +17463,8 @@ date,code,shares_100m,exchange,source,quality,method
 2026-12-28,510300,683.860877,上交所,https://query.sse.com.cn/commonQuery.do,official,exchange_disclosure
 2026-12-28,510310,378.465440,上交所,https://query.sse.com.cn/commonQuery.do,official,exchange_disclosure
 2026-12-28,510330,251.984498,上交所,https://query.sse.com.cn/commonQuery.do,official,exchange_disclosure
+2026-12-29,159915,682.754549,深交所,https://www.szse.cn/api/report/ShowReport/data,official,exchange_disclosure
+2026-12-29,159919,213.149166,深交所,https://www.szse.cn/api/report/ShowReport/data,official,exchange_disclosure
+2026-12-29,510300,681.502877,上交所,https://query.sse.com.cn/commonQuery.do,official,exchange_disclosure
+2026-12-29,510310,378.321440,上交所,https://query.sse.com.cn/commonQuery.do,official,exchange_disclosure
+2026-12-29,510330,251.426498,上交所,https://query.sse.com.cn/commonQuery.do,official,exchange_disclosure
